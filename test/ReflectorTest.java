@@ -6,15 +6,14 @@ import src.Rotor;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-public class ReflectorTester {
+public class ReflectorTest {
     Rotor rotor = new Rotor(0, "EKMFLGDQVZNTOWYHXUSPAIBRCJ");
 
     @Test
     public void standardReflection() {
         Reflector reflector = new Reflector(rotor);
 
-        var testChar = 'A';
-        var reflectedChar = reflector.reflect(testChar);
+        char reflectedChar = reflector.reflect('A');
 
         assertEquals('N', reflectedChar);
     }
@@ -23,8 +22,7 @@ public class ReflectorTester {
     public void customReflection() {
         Reflector reflector = new Reflector(rotor, 20);
 
-        var testChar = 'A';
-        var reflectedChar = reflector.reflect(testChar);
+        char reflectedChar = reflector.reflect('A');
 
         assertEquals('U', reflectedChar);
     }

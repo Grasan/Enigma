@@ -7,7 +7,7 @@ import src.Rotor;
 import static org.junit.jupiter.api.Assertions.assertAll;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-public class RotorTester {
+public class RotorTest {
 
     private static final String[] EXPECTED_WIRING = {
             "EKMFLGDQVZNTOWYHXUSPAIBRCJ",   // Model: Enigma 1, Rotor# I
@@ -15,12 +15,12 @@ public class RotorTester {
             "BDFHJLCPRTXVZNYEIWGAKMUSQO"    // Model: Enigma 1, Rotor# III
     };
 
-    private Rotor rotor1 = new Rotor(0, EXPECTED_WIRING[0]);
-    private Rotor rotor2 = new Rotor(0, EXPECTED_WIRING[1]);
-    private Rotor rotor3 = new Rotor(0, EXPECTED_WIRING[2]);
+    private Rotor rotor1;
+    private Rotor rotor2;
+    private Rotor rotor3;
 
     @BeforeEach
-    public void setup() {
+    public void setUp() {
         rotor1 = new Rotor(0, EXPECTED_WIRING[0]);
         rotor2 = new Rotor(0, EXPECTED_WIRING[1]);
         rotor3 = new Rotor(0, EXPECTED_WIRING[2]);
